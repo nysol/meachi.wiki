@@ -5,7 +5,7 @@ rake compile
 
 rake build
 
-rake install
+sudo rake install
 
 # necessary 
 mpich
