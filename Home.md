@@ -1,7 +1,9 @@
 Welcome to the meachi wiki!
 
-# simple INSTALL
-gem install nysol-meachi
+#  INSTALL
+rake compile
+rake build
+sudo rake install
 
 # necessary 
 mpich
